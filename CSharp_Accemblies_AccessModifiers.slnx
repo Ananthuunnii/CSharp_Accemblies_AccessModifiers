@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="Project_A/Project_A.csproj" />
-  <Project Path="Project_B/Project_B.csproj" />
+  <Project Path="Project_A/Project_A.csproj" Id="96b76b4e-491a-4c59-aae2-2e5e774e2d9b" />
+  <Project Path="Project_B/Project_B.csproj" Id="3e32ea83-7da3-4046-81c6-ce77c9a01c17" />
 </Solution>
