@@ -1,7 +1,15 @@
 ﻿using System;
+using Project_A;
 namespace Project_B
 {
-    internal class Class_X
+    class Class_X:Class_A
     {
+        void DisplayDerivedClass()
+        {
+            Console.WriteLine("inside the Project B inherited class X ");
+
+            //Console.WriteLine(privatevar);      // not accessible getting error
+
+        }
     }
 }

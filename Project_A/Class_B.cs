@@ -1,7 +1,15 @@
 ﻿using System;
 namespace Project_A
 {
-    internal class Class_B
+    class Class_B : Class_A
     {
+
+        // PRIVATE
+        void DisplayDerivedClass()
+        {
+            Console.WriteLine("inside the derived class");
+            //Console.WriteLine(privatevar);      // not accessible getting error
+        }
+
     }
 }
