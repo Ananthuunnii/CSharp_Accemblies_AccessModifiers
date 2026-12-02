@@ -6,10 +6,28 @@ namespace Project_B
     {
         void DisplayDerivedClass()
         {
-            Console.WriteLine("inside the Project B inherited class X ");
 
-            Class_Y classy = new Class_Y();
-            //Console.WriteLine(classy.privatevar);      // not accessible getting error
+            // PRIVATE
+            Console.WriteLine("inside the Project B inherited class X ");
+            Class_A classA = new Class_A();
+
+            //Console.WriteLine(classA.privatevar);      // not accessible getting error
+
+
+            //PROTECTED
+
+            //Console.WriteLine(classA.protectedVar);      // Not accessible by individual class
+
+            //INTERNAL
+
+            //Console.WriteLine(classA.internalVar);      // Not accessible by outer project class's properties
+
+            //PROTECTED INTERNAL
+            //Console.WriteLine(classA.prottdinternalVar);      //Not accessible by outside assembly 
+
+            //PUBLIC
+            Console.WriteLine(classA.publicVar);      // accessible by any class
+
         }
     }
 }
